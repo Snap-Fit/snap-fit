@@ -1,0 +1,11 @@
+brand,garment_type,gender,size,chest,waist,hip,length,shoulder,unit,measurement_type,is_half,match_on,ease_cm,source_url,date_collected
+Khaadi,kurta,women,XS,18,,,42,13.5,inch,garment,yes,chest,,https://us.khaadi.com/cambric-navy-kurta/1-26-306-A-H1-VG_MULTI.html,2026-12-30
+Khaadi,kurta,women,S,19,,,44,14,inch,garment,yes,chest,,https://us.khaadi.com/cambric-navy-kurta/1-26-306-A-H1-VG_MULTI.html,2026-12-30
+Khaadi,kurta,women,M,20,,,44,14.5,inch,garment,yes,chest,,https://us.khaadi.com/cambric-navy-kurta/1-26-306-A-H1-VG_MULTI.html,2026-12-30
+Khaadi,kurta,women,L,22,,,44,15,inch,garment,yes,chest,,https://us.khaadi.com/cambric-navy-kurta/1-26-306-A-H1-VG_MULTI.html,2026-12-30
+Khaadi,kurta,women,XL,24,,,44,16,inch,garment,yes,chest,,https://us.khaadi.com/cambric-navy-kurta/1-26-306-A-H1-VG_MULTI.html,2026-12-30
+Khaadi,pants,women,XS,,26.5,47,38,,inch,relaxed,no,waist,-6,https://us.khaadi.com/cambric-navy-kurta/1-26-306-A-H1-VG_MULTI.html,2026-12-30
+Khaadi,pants,women,S,,28,49,39,,inch,relaxed,no,waist,-6,https://us.khaadi.com/cambric-navy-kurta/1-26-306-A-H1-VG_MULTI.html,2026-12-30
+Khaadi,pants,women,M,,29.5,51,40,,inch,relaxed,no,waist,-6,https://us.khaadi.com/cambric-navy-kurta/1-26-306-A-H1-VG_MULTI.html,2026-12-30
+Khaadi,pants,women,L,,31,53,41,,inch,relaxed,no,waist,-6,https://us.khaadi.com/cambric-navy-kurta/1-26-306-A-H1-VG_MULTI.html,2026-12-30
+Khaadi,pants,women,XL,,32.5,55,42,,inch,relaxed,no,waist,-6,https://us.khaadi.com/cambric-navy-kurta/1-26-306-A-H1-VG_MULTI.html,2026-12-30
