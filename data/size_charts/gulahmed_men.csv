@@ -1,0 +1,9 @@
+brand,garment_type,gender,size,chest,waist,hip,length,shoulder,unit,measurement_type,is_half,match_on,ease_cm,source_url,date_collected
+Gul Ahmed,kurta,men,S,21.5,,,41,17.5,inch,garment,yes,chest,15,https://www.gulahmedshop.com/products/regular-fit-basic-suits-kp-bsc25-015,2026-12-30
+Gul Ahmed,kurta,men,M,22.5,,,42.5,18.5,inch,garment,yes,chest,15,https://www.gulahmedshop.com/products/regular-fit-basic-suits-kp-bsc25-015,2026-12-30
+Gul Ahmed,kurta,men,L,23.5,,,44,19.5,inch,garment,yes,chest,15,https://www.gulahmedshop.com/products/regular-fit-basic-suits-kp-bsc25-015,2026-12-30
+Gul Ahmed,kurta,men,XL,24.5,,,45,20.5,inch,garment,yes,chest,15,https://www.gulahmedshop.com/products/regular-fit-basic-suits-kp-bsc25-015,2026-12-30
+Gul Ahmed,pajama,men,S,,14,20,40,,inch,garment,yes,hip,,https://www.gulahmedshop.com/products/regular-fit-basic-suits-kp-bsc25-015,2026-12-30
+Gul Ahmed,pajama,men,M,,15,21,41.5,,inch,garment,yes,hip,,https://www.gulahmedshop.com/products/regular-fit-basic-suits-kp-bsc25-015,2026-12-30
+Gul Ahmed,pajama,men,L,,16,22,42,,inch,garment,yes,hip,,https://www.gulahmedshop.com/products/regular-fit-basic-suits-kp-bsc25-015,2026-12-30
+Gul Ahmed,pajama,men,XL,,17.5,23.5,42,,inch,garment,yes,hip,,https://www.gulahmedshop.com/products/regular-fit-basic-suits-kp-bsc25-015,2026-12-30

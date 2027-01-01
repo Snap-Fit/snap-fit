@@ -1,0 +1,13 @@
+brand,garment_type,gender,size,chest,waist,hip,length,shoulder,unit,measurement_type,is_half,match_on,ease_cm,source_url,date_collected
+J.,kurta,men,XS,22,,,38,17,inch,garment,yes,chest,20,J. product page size chart (add link),2026-12-30
+J.,kurta,men,S,23,,,39,17.5,inch,garment,yes,chest,20,J. product page size chart (add link),2026-12-30
+J.,kurta,men,M,24,,,40,18.5,inch,garment,yes,chest,20,J. product page size chart (add link),2026-12-30
+J.,kurta,men,L,25,,,42,19.5,inch,garment,yes,chest,20,J. product page size chart (add link),2026-12-30
+J.,kurta,men,XL,27,,,43,20.5,inch,garment,yes,chest,20,J. product page size chart (add link),2026-12-30
+J.,kurta,men,XXL,28.5,,,44,21.5,inch,garment,yes,chest,20,J. product page size chart (add link),2026-12-30
+J.,bottom (half elastic),men,XS,,25,,38,,inch,relaxed,no,waist,-6,J. product page size chart (add link),2026-12-30
+J.,bottom (half elastic),men,S,,27,,40,,inch,relaxed,no,waist,-6,J. product page size chart (add link),2026-12-30
+J.,bottom (half elastic),men,M,,29,,42,,inch,relaxed,no,waist,-6,J. product page size chart (add link),2026-12-30
+J.,bottom (half elastic),men,L,,31,,44,,inch,relaxed,no,waist,-6,J. product page size chart (add link),2026-12-30
+J.,bottom (half elastic),men,XL,,33,,45,,inch,relaxed,no,waist,-6,J. product page size chart (add link),2026-12-30
+J.,bottom (half elastic),men,XXL,,35,,46,,inch,relaxed,no,waist,-6,J. product page size chart (add link),2026-12-30

@@ -1,0 +1,13 @@
+brand,garment_type,gender,size,chest,waist,hip,length,shoulder,unit,measurement_type,is_half,match_on,ease_cm,source_url,date_collected
+J.,shirt,women,XS,18,,,36,13.5,inch,garment,yes,chest,,J. product page size chart (add link),2026-12-30
+J.,shirt,women,S,19,,,38,14,inch,garment,yes,chest,,J. product page size chart (add link),2026-12-30
+J.,shirt,women,M,20,,,39,14.5,inch,garment,yes,chest,,J. product page size chart (add link),2026-12-30
+J.,shirt,women,L,21,,,40,15,inch,garment,yes,chest,,J. product page size chart (add link),2026-12-30
+J.,shirt,women,XL,22,,,42,15.5,inch,garment,yes,chest,,J. product page size chart (add link),2026-12-30
+J.,shirt,women,XXL,24,,,42,16,inch,garment,yes,chest,,J. product page size chart (add link),2026-12-30
+J.,trouser,women,XS,,24,40,36,,inch,garment,no,hip,,J. product page size chart (add link),2026-12-30
+J.,trouser,women,S,,25,42,36,,inch,garment,no,hip,,J. product page size chart (add link),2026-12-30
+J.,trouser,women,M,,26,44,37,,inch,garment,no,hip,,J. product page size chart (add link),2026-12-30
+J.,trouser,women,L,,28,46,38,,inch,garment,no,hip,,J. product page size chart (add link),2026-12-30
+J.,trouser,women,XL,,31,48,39,,inch,garment,no,hip,,J. product page size chart (add link),2026-12-30
+J.,trouser,women,XXL,,34,50,40,,inch,garment,no,hip,,J. product page size chart (add link),2026-12-30
